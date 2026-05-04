@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login — Variation 3</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="blob-mid"></div>
+
+<div class="card">
+
+  <div class="card-header">
+    <div class="logo-row">
+    </div>
+    <h2 class="card-title">Welcome<br>Back</h2>
+    <p class="card-sub">Sign in to continue to your account.</p>
+  </div>
+
+  <form id="loginForm" novalidate>
+
+    <div class="field">
+      <label for="username">Username</label>
+      <input type="text" id="username" placeholder="Enter username" autocomplete="username" />
+      <div class="err-msg" id="usernameErr"></div>
+    </div>
+
+    <div class="field">
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter password" autocomplete="current-password" />
+      <div class="err-msg" id="passwordErr"></div>
+    </div>
+
+    <div class="options-row">
+      <label class="remember">
+        <input type="checkbox" /> Remember me
+      </label>
+      <a href="#" class="forgot">Forgot password?</a>
+    </div>
+
+    <button type="submit" class="btn-login">Sign In</button>
+
+    <div class="card-foot">
+      No account? <a href="#">Register now</a>
+    </div>
+
+   
+
+  </form>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
